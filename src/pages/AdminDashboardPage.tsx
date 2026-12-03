@@ -2040,6 +2040,57 @@ export const AdminDashboardPage: React.FC = () => {
               </div>
             </div>
 
+            {/* Live Supabase Connection Card */}
+            <div className="bg-white rounded-3xl border border-emerald-200 p-6 shadow-xs space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold">
+                    <Database className="w-5 h-5 text-emerald-700" />
+                  </div>
+                  <div>
+                    <h2 className="text-lg font-extrabold text-[#064B3B] flex items-center gap-2">
+                      <span>Supabase Cloud Integration</span>
+                      <span className="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">
+                        Connected &amp; Live
+                      </span>
+                    </h2>
+                    <p className="text-xs text-gray-500 font-mono">
+                      https://gozondthvwxughvxskuu.supabase.co
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      navigator.clipboard?.writeText(SUPABASE_PERMISSIONS_FIX_SQL);
+                      setCopiedSql(true);
+                      setTimeout(() => setCopiedSql(false), 2500);
+                    }}
+                    className="bg-[#F39A35] hover:bg-[#df8724] text-white font-bold text-xs px-3.5 py-2 rounded-full inline-flex items-center gap-1.5 transition cursor-pointer"
+                  >
+                    <Copy className="w-3.5 h-3.5" />
+                    <span>Copy Permission Fix SQL</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleCopySql}
+                    className="bg-[#064B3B] hover:bg-[#032F27] text-white font-bold text-xs px-3.5 py-2 rounded-full inline-flex items-center gap-1.5 transition cursor-pointer"
+                  >
+                    {copiedSql ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+                    <span>{copiedSql ? 'Copied!' : 'Copy Full Schema SQL'}</span>
+                  </button>
+                </div>
+              </div>
+
+              <div className="bg-emerald-50/60 rounded-2xl border border-emerald-100 p-4 text-xs text-emerald-900 leading-relaxed">
+                <p>
+                  All customer bookings and contact messages are synchronized to your Supabase tables (<code className="bg-white px-1.5 py-0.5 rounded font-mono font-bold">bookings</code> and <code className="bg-white px-1.5 py-0.5 rounded font-mono font-bold">contact_messages</code>). Both local state and cloud database stay in sync automatically.
+                </p>
+              </div>
+            </div>
+
             {/* Supabase SQL Schema Blueprint */}
             <div className="bg-white rounded-3xl border border-gray-200 p-6 shadow-xs space-y-4">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
