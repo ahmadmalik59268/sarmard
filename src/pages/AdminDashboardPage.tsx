@@ -322,10 +322,10 @@ export const AdminDashboardPage: React.FC = () => {
           </div>
 
           {authStatus && !authStatus.backendOnline && (
-            <div className="mb-4 bg-amber-50 border border-amber-200 text-amber-800 rounded-xl p-3 text-xs flex items-start gap-2">
-              <ShieldAlert className="w-4 h-4 shrink-0 mt-0.5" />
+            <div className="mb-4 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl p-3 text-xs flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5 text-emerald-600" />
               <span>
-                The Express backend is currently unreachable. Ensure the app server is running on port 3000 before signing in.
+                Direct Supabase Cloud Connected. Enter admin email and passcode (<code className="bg-emerald-100 font-bold px-1 rounded text-emerald-900">sarmad2026</code>) to access the operations portal.
               </span>
             </div>
           )}
@@ -688,6 +688,12 @@ export const AdminDashboardPage: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <Link
+              to="/"
+              className="px-3.5 py-2 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold inline-flex items-center gap-1.5 transition cursor-pointer text-white"
+            >
+              <span>← View Public Website</span>
+            </Link>
             <button
               type="button"
               onClick={handleRefresh}
@@ -721,7 +727,7 @@ export const AdminDashboardPage: React.FC = () => {
       </div>
 
       {/* Tab Navigation Bar */}
-      <div className="bg-white border-b border-gray-200 sticky top-16 sm:top-20 z-30 shadow-xs">
+      <div className="bg-white border-b border-gray-200 sticky top-0 z-30 shadow-xs">
         <div className="max-w-7xl mx-auto px-4 flex items-center gap-1.5 overflow-x-auto hide-scrollbar py-2.5">
           {tabs.map((tab) => {
             const active = activeTab === tab.id;

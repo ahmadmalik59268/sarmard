@@ -76,33 +76,35 @@ export const CoverageAccordion: React.FC = () => {
               key={item.id}
               onMouseEnter={() => setActiveId(item.id)}
               onClick={() => setActiveId(item.id)}
-              className={`relative rounded-3xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-500 ease-in-out group border border-white/20 flex flex-col justify-end p-6 ${
-                isActive ? 'flex-[3.8] bg-[#064B3B]' : 'flex-[0.75] bg-gray-900'
+              className={`relative rounded-3xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-500 ease-in-out group flex flex-col justify-end p-6 ${
+                isActive
+                  ? 'flex-[3.8] bg-neutral-950 border-2 border-[#F39A35] ring-4 ring-[#F39A35]/25 shadow-2xl shadow-[#F39A35]/20'
+                  : 'flex-[0.75] bg-neutral-900 border border-white/20 hover:border-[#F39A35] hover:shadow-xl hover:shadow-[#F39A35]/15'
               }`}
             >
               <SafeImage
                 src={item.image}
                 alt={item.title}
                 className={`absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out ${
-                  isActive ? 'scale-105 opacity-100' : 'scale-100 group-hover:scale-105 opacity-85'
+                  isActive ? 'scale-105 opacity-100' : 'scale-100 group-hover:scale-105 opacity-80 group-hover:opacity-95'
                 }`}
               />
               <div
                 className={`absolute inset-0 transition-opacity duration-500 ${
                   isActive
-                    ? 'bg-gradient-to-t from-black/85 via-black/30 to-transparent'
-                    : 'bg-gradient-to-t from-black/80 via-black/40 to-transparent'
+                    ? 'bg-gradient-to-t from-black/90 via-black/35 to-transparent'
+                    : 'bg-gradient-to-t from-black/85 via-black/45 to-transparent group-hover:via-black/30'
                 }`}
               />
 
-              {/* Inactive state: Vertical rotated title positioned at bottom */}
+              {/* Inactive state: Vertical rotated title positioned at bottom with yellow highlight on hover */}
               <div
                 className={`absolute inset-0 p-6 flex flex-col justify-end transition-opacity duration-300 ${
                   isActive ? 'opacity-0 pointer-events-none' : 'opacity-100'
                 }`}
               >
                 <div className="transform -rotate-90 origin-bottom-left mb-4 whitespace-nowrap">
-                  <span className="text-white font-extrabold text-lg tracking-wide drop-shadow-md">
+                  <span className="text-white group-hover:text-[#F39A35] font-extrabold text-lg tracking-wide drop-shadow-md transition-colors duration-300">
                     {item.title}
                   </span>
                 </div>
@@ -117,21 +119,21 @@ export const CoverageAccordion: React.FC = () => {
                 }`}
               >
                 <div className="flex items-end justify-between gap-4 w-full">
-                  <div className="space-y-1 max-w-lg">
+                  <div className="space-y-1.5 max-w-lg">
                     <div className="flex items-center gap-2">
-                      <MapPin className="w-5 h-5 text-[#F39A35] shrink-0" />
-                      <h3 className="font-extrabold text-2xl sm:text-3xl text-white tracking-tight drop-shadow-sm">
+                      <MapPin className="w-5 h-5 text-[#F39A35] shrink-0 drop-shadow-sm" />
+                      <h3 className="font-extrabold text-2xl sm:text-3xl text-white tracking-tight drop-shadow-md">
                         {item.title}
                       </h3>
                     </div>
-                    <p className="text-xs sm:text-sm text-gray-200 font-normal leading-relaxed pl-7 drop-shadow-xs">
+                    <p className="text-xs sm:text-sm text-gray-100 font-normal leading-relaxed pl-7 drop-shadow-sm">
                       {item.subtitle}
                     </p>
                   </div>
 
                   <Link
                     to={item.to}
-                    className="shrink-0 bg-white hover:bg-[#F39A35] text-[#064B3B] hover:text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center gap-1.5 hover:scale-105 hover:-translate-y-0.5 whitespace-nowrap cursor-pointer"
+                    className="shrink-0 bg-white hover:bg-[#F39A35] text-gray-900 hover:text-white border border-white hover:border-[#F39A35] font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center gap-1.5 hover:scale-105 hover:-translate-y-0.5 whitespace-nowrap cursor-pointer"
                   >
                     <span>Book a ride</span>
                     <ArrowRight className="w-4 h-4" />
@@ -151,14 +153,16 @@ export const CoverageAccordion: React.FC = () => {
             <div
               key={item.id}
               onClick={() => setActiveId(item.id)}
-              className={`relative rounded-2xl overflow-hidden shadow-md transition-all duration-300 border border-gray-100 flex flex-col justify-end p-5 ${
-                isActive ? 'min-h-[280px]' : 'min-h-[130px]'
+              className={`relative rounded-2xl overflow-hidden shadow-md transition-all duration-300 flex flex-col justify-end p-5 ${
+                isActive
+                  ? 'min-h-[280px] bg-neutral-950 border-2 border-[#F39A35] ring-2 ring-[#F39A35]/30'
+                  : 'min-h-[130px] bg-neutral-900 border border-gray-700/60 hover:border-[#F39A35]'
               }`}
             >
               <SafeImage
                 src={item.image}
                 alt={item.title}
-                className="absolute inset-0 w-full h-full object-cover opacity-95"
+                className="absolute inset-0 w-full h-full object-cover opacity-90"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
               <div className="relative z-10 text-white">
@@ -168,10 +172,10 @@ export const CoverageAccordion: React.FC = () => {
                 </div>
                 {isActive ? (
                   <div className="mt-2 space-y-3">
-                    <p className="text-xs text-gray-200 leading-relaxed">{item.subtitle}</p>
+                    <p className="text-xs text-gray-100 leading-relaxed">{item.subtitle}</p>
                     <Link
                       to={item.to}
-                      className="inline-flex items-center gap-2 text-xs font-bold bg-white hover:bg-[#F39A35] text-[#064B3B] hover:text-white px-4 py-2 rounded-full shadow transition-all duration-300"
+                      className="inline-flex items-center gap-2 text-xs font-bold bg-white hover:bg-[#F39A35] text-gray-900 hover:text-white px-4 py-2 rounded-full shadow transition-all duration-300"
                     >
                       <span>Book a ride</span>
                       <ArrowRight className="w-3.5 h-3.5" />

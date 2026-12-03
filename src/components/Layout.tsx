@@ -94,6 +94,15 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  // Dedicated standalone operations page for /admin — isolated from public storefront navigation
+  if (location.pathname.startsWith('/admin')) {
+    return (
+      <div className="min-h-screen bg-[#F4F8F5] text-gray-800">
+        <main className="w-full">{children}</main>
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen flex flex-col bg-[#FAFCF8] text-gray-800">
       {/* Top Notification & Utility Bar — zero Admin links exposed */}
