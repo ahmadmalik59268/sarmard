@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --color-brand-green: #064B3B;
+  --color-brand-green-dark: #032F27;
+  --color-brand-green-light: #EBF5F0;
+  --color-brand-orange: #F39A35;
+  --color-brand-orange-dark: #df8724;
+  --color-brand-softbg: #F4F8F5;
+  --color-brand-creambg: #FAF8EF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+@keyframes hero-fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(24px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes hero-zoom-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes subtle-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes slow-bg-drift {
+  0%,
+  100% {
+    transform: scale(1.02) translateY(0px);
+  }
+  50% {
+    transform: scale(1.06) translateY(-6px);
+  }
+}
+
+@keyframes soft-panel-in {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-in {
+  animation: hero-fade-up 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-in-delay {
+  animation: hero-fade-up 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+.animate-hero-in-delay-2 {
+  animation: hero-zoom-in 0.78s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+.animate-hero-bg {
+  animation: slow-bg-drift 18s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: subtle-float 4.5s ease-in-out infinite;
+}
+
+.animate-panel-in {
+  animation: soft-panel-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-hero-in,
+  .animate-hero-in-delay,
+  .animate-hero-in-delay-2,
+  .animate-hero-bg,
+  .animate-float-gentle,
+  .animate-panel-in {
+    animation: none;
+  }
+}

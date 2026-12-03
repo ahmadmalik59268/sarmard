@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sarmad Cabs - Your Trusted Ride Partner for Airport Transfers &amp; Ziyarat Trips</title>
+<!-- Tailwind CSS v3 with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<!-- FontAwesome Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#064B3B',
+              'green-dark': '#032F27',
+              'green-light': '#EBF5F0',
+              orange: '#F39A35',
+              'orange-dark': '#df8724',
+              softbg: '#F4F8F5',
+              creambg: '#FAF8EF'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-scrollbars-and-tweaks">
+    html {
+      scroll-behavior: smooth;
+    }
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800 bg-[#FAFCF8] antialiased selection:bg-[#F39A35] selection:text-white">
+<!-- BEGIN: TopNotificationBar -->
+<header class="w-full bg-[#032F27] text-gray-200 text-xs py-2 px-4 border-b border-emerald-900/40">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+<!-- Contact details -->
+<div class="flex items-center space-x-6">
+<a class="flex items-center gap-2 hover:text-[#F39A35] transition-colors" href="tel:+966591262425">
+<i class="fa-solid fa-phone text-xs text-[#F39A35]"></i>
+<span>+966 591 26 24 25</span>
+</a>
+<a class="flex items-center gap-2 hover:text-[#F39A35] transition-colors" href="mailto:sarmadcabs@gmail.com">
+<i class="fa-regular fa-envelope text-xs text-[#F39A35]"></i>
+<span>sarmadcabs@gmail.com</span>
+</a>
+</div>
+<!-- Location Breadcrumbs -->
+<div class="hidden md:flex items-center space-x-2 text-gray-300 text-[11px] font-medium tracking-wide">
+<span class="hover:text-white cursor-pointer">Jeddah Airport</span>
+<span>•</span>
+<span class="hover:text-white cursor-pointer">Makkah</span>
+<span>•</span>
+<span class="hover:text-white cursor-pointer">Madinah</span>
+<span>•</span>
+<span class="hover:text-white cursor-pointer">Taif</span>
+<span>•</span>
+<span class="hover:text-white cursor-pointer">Badr</span>
+</div>
+</div>
+</header>
+<!-- END: TopNotificationBar -->
+<!-- BEGIN: MainNavigation -->
+<nav class="w-full bg-white border-b border-gray-100 sticky top-0 z-50 shadow-sm" data-purpose="site-navigation">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+<!-- Brand Logo -->
+<a class="flex items-center gap-3" href="#">
+<div class="w-10 h-10 rounded-full bg-[#064B3B] flex items-center justify-center text-[#F39A35] shadow-sm">
+<i class="fa-solid fa-car-side text-lg"></i>
+</div>
+<div class="flex flex-col">
+<span class="text-xl font-extrabold tracking-tight text-[#064B3B] leading-none uppercase">Sarmad<span class="text-[#F39A35]">Cabs</span></span>
+<span class="text-[10px] text-gray-500 font-semibold tracking-wider uppercase">Holy Cities &amp; Airport Rides</span>
+</div>
+</a>
+<!-- Desktop Navigation Links -->
+<div class="hidden lg:flex items-center space-x-8 text-sm font-semibold text-gray-700">
+<a class="text-[#064B3B] hover:text-[#F39A35] transition" href="#home">Home</a>
+<a class="hover:text-[#064B3B] transition" href="#about">About Us</a>
+<a class="hover:text-[#064B3B] transition" href="#services">Services</a>
+<a class="hover:text-[#064B3B] transition" href="#booking">Book A Ride</a>
+<a class="hover:text-[#064B3B] transition" href="#ziyarat">Ziyarat Tours</a>
+<a class="hover:text-[#064B3B] transition" href="#contact">Contact</a>
+</div>
+<!-- Action Button & Cart -->
+<div class="flex items-center space-x-5">
+<a aria-label="Shopping Cart" class="relative text-gray-600 hover:text-[#064B3B] p-2" href="#cart">
+<i class="fa-solid fa-cart-shopping text-base"></i>
+</a>
+<a class="bg-[#F39A35] hover:bg-[#df8724] text-white text-xs sm:text-sm font-bold py-2.5 px-6 rounded-full shadow-md hover:shadow-lg transition-all flex items-center gap-2" href="#booking">
+<span>Book Now</span>
+<i class="fa-solid fa-arrow-right text-xs"></i>
+</a>
+</div>
+</div>
+</nav>
+<!-- END: MainNavigation -->
+<!-- BEGIN: HeroBannerSection -->
+<section class="relative bg-gradient-to-b from-[#F4F8F5] via-[#edf5f0] to-[#FAFCF8] pt-10 pb-20 overflow-hidden" data-purpose="hero-section" id="home">
+<!-- Top Route Micro-pill -->
+<div class="max-w-4xl mx-auto text-center px-4 mb-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100/70 border border-emerald-200 text-[#064B3B] text-xs font-bold uppercase tracking-widest">
+<span>Jeddah</span>
+<span class="text-orange-500 font-extrabold">•</span>
+<span>Makkah</span>
+<span class="text-orange-500 font-extrabold">•</span>
+<span>Madinah</span>
+</div>
+</div>
+<!-- Main Hero Headings -->
+<div class="max-w-4xl mx-auto text-center px-4">
+<h1 class="text-3xl sm:text-5xl lg:text-[44px] font-extrabold text-[#064B3B] leading-tight mb-4">
+        Your Trusted Ride Partner for <br class="hidden sm:inline"/>
+<span class="text-emerald-700">Airport Transfers</span> <span class="text-[#F39A35]">&amp; Ziyarat Trips</span>
+</h1>
+<p class="text-sm sm:text-base text-gray-600 max-w-2xl mx-auto leading-relaxed mb-10">
+        With Sarmad Cabs, book a private car with a professional driver for Jeddah Airport pickups, Makkah and Madinah transfers and Ziyarat trips. Pre-book in minutes and we confirm every ride with you on WhatsApp.
+      </p>
+</div>
+<!-- Hero Daytime Terminal/Sky Canopy Scenic Backdrop -->
+<div class="max-w-6xl mx-auto px-4 relative mb-12">
+<div class="relative w-full h-48 sm:h-72 lg:h-84 rounded-3xl overflow-hidden shadow-xl border-4 border-white">
+<img alt="Jeddah Airport bright daytime terminal canopy structure with clear blue sky" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8lx6ZAgsw0ux54y6SCNLt22xJ9rN6sRbxUCH-zScT-Xg9Y8e5pZY46CruMAQAvRkX2-20bvUB9iEg0mbZDxhDxNIEmcHca-D7V2s5jtBtnjLh2vcxXvPFMvVwc-BJ_PPJdPYEYarefDVQHxfkiSxbewPTQYONiLAnSVE-CXZ8Y4DgFJCZH_7fVzAC20d76rLq38ATvyEmBXr_sAswYeBmnuZHEYrDL1BD4Yn5CInt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-6 text-white text-xs sm:text-sm font-medium flex items-center gap-2 drop-shadow">
+<i class="fa-solid fa-location-dot text-[#F39A35]"></i>
+<span>King Abdulaziz International Airport (JED) Arrivals &amp; Terminal Pickups</span>
+</div>
+</div>
+</div>
+<!-- Floating Booking Widget -->
+<div class="max-w-5xl mx-auto px-4 -mt-16 sm:-mt-24 relative z-20" data-purpose="booking-widget" id="booking">
+<div class="bg-white rounded-2xl shadow-2xl border border-gray-100 p-4 sm:p-6 backdrop-blur-md">
+<!-- Tab Selectors -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-6 border-b border-gray-100 pb-4">
+<button class="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold bg-[#064B3B] text-white shadow-sm transition">
+<i class="fa-solid fa-plane-arrival"></i>
+<span>Airport Transfer</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-xs sm:text-sm font-semibold bg-gray-50 text-gray-700 hover:bg-gray-100 transition">
+<i class="fa-solid fa-city text-gray-500"></i>
+<span>City &amp; Intercity</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-xs sm:text-sm font-semibold bg-gray-50 text-gray-700 hover:bg-gray-100 transition">
+<i class="fa-solid fa-mosque text-gray-500"></i>
+<span>Ziyarat Tours</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-xs sm:text-sm font-semibold bg-gray-50 text-gray-700 hover:bg-gray-100 transition">
+<i class="fa-solid fa-route text-gray-500"></i>
+<span>Custom Ride</span>
+</button>
+</div>
+<!-- Input Fields Row -->
+<form class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end" onsubmit="event.preventDefault();">
+<!-- Route Dropdown -->
+<div class="lg:col-span-1">
+<label class="block text-[11px] font-bold uppercase tracking-wider text-gray-500 mb-1">Route</label>
+<div class="relative">
+<select class="w-full text-xs sm:text-sm font-medium rounded-lg border-gray-200 focus:border-[#064B3B] focus:ring focus:ring-emerald-200/50 py-2.5 pl-3 pr-8 bg-gray-50/50 text-gray-800">
+<option>Choose your route</option>
+<option>Jeddah Airport to Makkah Hotel</option>
+<option>Makkah to Madinah Hotel</option>
+<option>Madinah to Jeddah Airport</option>
+<option>Makkah to Taif Day Trip</option>
+</select>
+</div>
+</div>
+<!-- Pickup Date -->
+<div>
+<label class="block text-[11px] font-bold uppercase tracking-wider text-gray-500 mb-1">Pickup Date</label>
+<div class="relative">
+<input class="w-full text-xs sm:text-sm font-medium rounded-lg border-gray-200 focus:border-[#064B3B] focus:ring focus:ring-emerald-200/50 py-2.5 px-3 bg-gray-50/50 text-gray-800" type="date" value="2025-04-15"/>
+</div>
+</div>
+<!-- Pickup Time -->
+<div>
+<label class="block text-[11px] font-bold uppercase tracking-wider text-gray-500 mb-1">Pickup Time</label>
+<div class="relative">
+<input class="w-full text-xs sm:text-sm font-medium rounded-lg border-gray-200 focus:border-[#064B3B] focus:ring focus:ring-emerald-200/50 py-2.5 px-3 bg-gray-50/50 text-gray-800" type="time" value="14:30"/>
+</div>
+</div>
+<!-- Vehicle Choice -->
+<div>
+<label class="block text-[11px] font-bold uppercase tracking-wider text-gray-500 mb-1">Vehicle</label>
+<div class="relative">
+<select class="w-full text-xs sm:text-sm font-medium rounded-lg border-gray-200 focus:border-[#064B3B] focus:ring focus:ring-emerald-200/50 py-2.5 pl-3 pr-8 bg-gray-50/50 text-gray-800">
+<option>Hyundai Staria (7-9 Seat)</option>
+<option>Toyota Camry (Sedan)</option>
+<option>Hyundai Sonata (Sedan)</option>
+<option>GMC Yukon (SUV 7 Seat)</option>
+<option>Toyota Hiace (Van 11 Seat)</option>
+</select>
+</div>
+</div>
+<!-- Check & Book Submit Button -->
+<div>
+<button class="w-full bg-[#F39A35] hover:bg-[#df8724] text-white font-bold text-xs sm:text-sm py-2.5 px-4 rounded-lg shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2" type="submit">
+<i class="fa-solid fa-magnifying-glass text-xs"></i>
+<span>Check &amp; Book</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- END: HeroBannerSection -->
+<!-- BEGIN: OrangeRibbonStrip -->
+<section class="bg-[#F39A35] text-white py-3.5 px-4 shadow-sm overflow-hidden" data-purpose="services-ticker">
+<div class="max-w-7xl mx-auto flex items-center justify-center text-center flex-wrap gap-y-2 gap-x-4 text-xs sm:text-sm font-bold uppercase tracking-wider">
+<span>Jeddah Airport</span>
+<span class="text-white/60">•</span>
+<span>Makkah</span>
+<span class="text-white/60">•</span>
+<span>Madinah</span>
+<span class="text-white/60">•</span>
+<span>Taif</span>
+<span class="text-white/60">•</span>
+<span>Badr Ziyarat</span>
+<span class="text-white/60">•</span>
+<span>Hotel Transfers</span>
+<span class="text-white/60">•</span>
+<span class="hidden md:inline">Train Station Pickup</span>
+</div>
+</section>
+<!-- END: OrangeRibbonStrip -->
+<!-- BEGIN: CoverageAreasSection -->
+<section class="py-20 px-4 max-w-7xl mx-auto" data-purpose="coverage-areas">
+<!-- Header -->
+<div class="text-center mb-12">
+<p class="text-xs font-extrabold uppercase tracking-widest text-[#F39A35] mb-2">WHERE WE TAKE YOU</p>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-[#064B3B] mb-3">Our Coverage Areas</h2>
+<p class="text-sm text-gray-500 max-w-xl mx-auto">
+        Airport pickups, city rides and holy-city transfers across Jeddah, Makkah, Madinah, Taif and Badr.
+      </p>
+</div>
+<!-- Gallery Card Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-stretch">
+<!-- Big Card: Jeddah Airport -->
+<div class="md:col-span-4 relative rounded-2xl overflow-hidden min-h-[360px] shadow-sm group border border-gray-100 flex flex-col justify-end p-6">
+<img alt="Jeddah Airport Canopy and Terminals" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfiT24EXyAQKlxkdVX1dwtU9xOj1YvWDeer4s5eFrZeyrjQVhacw8_LVfCKx_xHf6bYucDhuLIMMcEgZVpWC_R_lbVHR_ziBV2dc_CVhX6Zlq3xBH0fR_hDj8oqaYBELHbVC0rCTAaU3NHqj_lFkNPU9zqcSF1fZIsyQxmkYDGn4qU-o98ueTyVcxKmfl4o872FuZpkapJtJ72ly38Xuxx5cZ9tGTRDMyW8z_Vnb8Y"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+<div class="relative z-10 text-white">
+<div class="flex items-center gap-2 mb-1">
+<i class="fa-solid fa-location-dot text-[#F39A35] text-sm"></i>
+<h3 class="font-bold text-lg sm:text-xl">Jeddah Airport</h3>
+</div>
+<p class="text-xs text-gray-200 mb-4 font-normal">Pre-booked pickups from the arrivals area</p>
+<a class="inline-flex items-center gap-2 text-xs font-bold text-white bg-white/20 hover:bg-white/30 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/30 transition" href="#booking">
+<span>Book a ride</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</div>
+<!-- Vertical Card: Makkah -->
+<div class="md:col-span-2 relative rounded-2xl overflow-hidden min-h-[360px] shadow-sm group border border-gray-100 flex flex-col justify-end p-5">
+<img alt="Makkah Clock Tower and Holy Mosque" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ6BDg3uorEcw-b91efVEM1gBh6DxNWg0nHota7Pox2dCDMVV65Na5JmEkg09hF7uwJfdR9YIHerD0P_VGwY2klempFp2ElHmyNXIIdtToK0or90ZjggQwVKtZaU9BJ_SvLH4FMYVBhq_GDKGmTl3LMuiV9vs613sprN0IijEd6vZUVDPraFgDx5cKwZ2w2rFNMTDStZxOUDaEdNtmXKP_YUnUG-VE4vB2NSXFzpx3"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+<div class="relative z-10 text-white">
+<span class="inline-block transform -rotate-90 origin-bottom-left text-xs uppercase tracking-widest font-extrabold text-white/80 absolute bottom-12 left-4">Destination</span>
+<h3 class="font-bold text-base text-white">Makkah</h3>
+</div>
+</div>
+<!-- Vertical Card: Madinah -->
+<div class="md:col-span-2 relative rounded-2xl overflow-hidden min-h-[360px] shadow-sm group border border-gray-100 flex flex-col justify-end p-5">
+<img alt="Prophet's Mosque Minarets in Madinah" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS6Iql8ltzHuHSDACiI0uhLwQTU_wWh1rspLeoK_KMQlZKEwDZFf4bnkb0bA389AQpKr9BCphdk87rLrP2Vo_lacUFFbaaB8dnDPfJvdncBHSTRBCuhEKWpz-smTUQZdXpnAOj1rr0U0u-cKIEquoqibiSqGMhYEdbKAZzHNOnIpENJyGp-gICW50zzbrW60IPi3eB5VEBHU_DNlp6GPPzH7-uqzdeifvDlfiMELiE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+<div class="relative z-10 text-white">
+<h3 class="font-bold text-base text-white">Madinah</h3>
+</div>
+</div>
+<!-- Vertical Card: Jeddah City -->
+<div class="md:col-span-2 relative rounded-2xl overflow-hidden min-h-[360px] shadow-sm group border border-gray-100 flex flex-col justify-end p-5">
+<img alt="Jeddah City Highway and Corniche" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKbv9_YLaSZr6r8Q5TngBjfgVXKJQ1m7GZpvRt5oBUwMCxGY0j3QMQZ0DXy-4owTKVseKyWmOhr-t0N-7f-RreVlb2lH-aGsUr-1FUzCGyCzcgA0gj7WbqEzjynoPzf_IK071_HXjFXSAQgRGQjQ7DCG1asOrrm76j1oPFb_VRDTfC01WcIJrOhNE22QRMKOilbjlODCn-8zzuErTExoU4IvUwytaspKqTmxgfcmoJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+<div class="relative z-10 text-white">
+<h3 class="font-bold text-base text-white">Jeddah City</h3>
+</div>
+</div>
+<!-- Vertical Card: Taif & Badr -->
+<div class="md:col-span-2 relative rounded-2xl overflow-hidden min-h-[360px] shadow-sm group border border-gray-100 flex flex-col justify-end p-5">
+<img alt="Taif Mountains and scenic roads" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDWCjUSfTBPCTBT7pNFzZcWMCquB1-0vmUBW1i9ViTY3CuNQIrH8wWXeCiIFPgQ8pWNscH7uQNW_fGVS-9ft__xuzyMm7j1fYX2mgsV31y1sqcaGcMzEYLNOldAbsSXcxeePdIoaAyOs2C79gKFnXSeXUzAEqdYpTAtVpiZSSZIReybrld41EK63WMHE4UkmF9ee2VSjiLqmD5POhjczDaDVPZWVLvSTEluM1WCiZj"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+<div class="relative z-10 text-white">
+<h3 class="font-bold text-base text-white">Taif and Badr</h3>
+</div>
+</div>
+</div>
+<!-- Center Button -->
+<div class="mt-8 text-center">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-[#F39A35] hover:text-[#064B3B] border border-[#F39A35]/40 hover:border-[#064B3B] px-5 py-2.5 rounded-full transition" href="#services">
+<span>See all services</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</section>
+<!-- END: CoverageAreasSection -->
+<!-- BEGIN: RidesPlannedServicesSection -->
+<section class="py-20 bg-white border-t border-b border-gray-100" data-purpose="services-grid" id="services">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Heading -->
+<div class="text-center mb-14">
+<p class="text-xs font-extrabold uppercase tracking-widest text-[#F39A35] mb-2">OUR SERVICES</p>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-[#064B3B] mb-3">Rides Planned Around Your Journey</h2>
+<p class="text-sm text-gray-500 max-w-xl mx-auto">
+          Pick the service that fits your trip. Every ride is booked in advance and confirmed with you.
+        </p>
+</div>
+<!-- 6 Service Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1: Airport Transfers -->
+<article class="bg-[#FAFDFB] border border-gray-200/80 rounded-2xl overflow-hidden hover:shadow-lg transition-all flex flex-col justify-between">
+<div>
+<div class="relative h-44 w-full overflow-hidden">
+<img alt="Airport car terminal transfer" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpvBtfHsNMeLHPE8Rzd-qHJl2Reutj48SWR1KXcND7adOaRg4EFFJsESqfMxxPMnZczxh_3l03hSz2LXZkwAYkx_b9WJlV0jmvbU1p-RxQKDOirPpnekjAwj4524JZxItZQd2z6kNKO-vM9_MicgEL3ydSPnCrgC4Oi-VnoaIdh2WGyI1q9xcO9trG0NMJIQXLpWzMaCi9195V87dF8347QwZsoVzLfBo9v3gUjLGa"/>
+<span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-[#064B3B] font-bold text-[10px] uppercase px-2.5 py-1 rounded-full shadow-sm">Airport transfer</span>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-[#064B3B] mb-2">Jeddah Airport Transfers</h3>
+<p class="text-xs text-gray-600 leading-relaxed mb-4">
+                Land at Jeddah and go straight to your hotel in Makkah, Madinah or Jeddah in a private, air-conditioned car.
+              </p>
+<ul class="text-xs text-gray-600 space-y-2 mb-6">
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Pickup from the arrivals area</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Transfers to Makkah, Madinah and Jeddah hotels</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Return rides back to the airport</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="px-6 pb-6">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-[#064B3B] hover:text-[#F39A35] transition" href="#booking">
+<span>Book an airport ride</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</article>
+<!-- Card 2: Holy Cities Transfer -->
+<article class="bg-[#FAFDFB] border border-gray-200/80 rounded-2xl overflow-hidden hover:shadow-lg transition-all flex flex-col justify-between">
+<div>
+<div class="relative h-44 w-full overflow-hidden">
+<img alt="Highway connecting Makkah and Madinah" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAW4B4H6zyr3zdLNU0Dx-VBdvEamo_QTvxGakTaYqT1WW20iIZ1U93ncJHCpWdlovOeme4aoa2t8wLQLSh5jmojYcZsWTAw2zKf5-wOUS5yxqDz1bv6dV7W3mIPhu_Z-f1ozn1oN91J43BVVcAsjd56Ijgxvk3LGKSUEpHvxGys0RbNEaDS5_ZlLuSZPVPCsqxSFCIGMr_aIdhJDl72NwBsOZ0gs7WjCHYBTCsTrCck"/>
+<span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-[#064B3B] font-bold text-[10px] uppercase px-2.5 py-1 rounded-full shadow-sm">Between the holy cities</span>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-[#064B3B] mb-2">Makkah and Madinah Transfers</h3>
+<p class="text-xs text-gray-600 leading-relaxed mb-4">
+                Travel between Makkah and Madinah in comfort, with space for the whole family and your luggage.
+              </p>
+<ul class="text-xs text-gray-600 space-y-2 mb-6">
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Hotel to hotel, door to door</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Optional route via Badr (extra charges)</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Rest stops on request</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="px-6 pb-6">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-[#064B3B] hover:text-[#F39A35] transition" href="#booking">
+<span>Book an intercity ride</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</article>
+<!-- Card 3: Hotel & City Rides -->
+<article class="bg-[#FAFDFB] border border-gray-200/80 rounded-2xl overflow-hidden hover:shadow-lg transition-all flex flex-col justify-between">
+<div>
+<div class="relative h-44 w-full overflow-hidden">
+<img alt="City streets and train station taxi" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJGmOQVAwpuQ0N_OJG6Kkh9qRGr_6czBMO-oeOS1TGQq63bRS6lsNPsnXI2MAdShva0j_QKdXZak3z7O3XNms1gSTokRhFmVe1725zwopQbxbTvnt7NyJLUSZ6K_EcpLIkvgEnwMeENwyz3rMjXvwvcy240PnAPJKjC65Lcqx545Sj7YHVFZDddQlcYvwhqiC53kDun23-C0P0JQfwVNmwuMb8s08e6tUSXZOZELqu"/>
+<span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-[#064B3B] font-bold text-[10px] uppercase px-2.5 py-1 rounded-full shadow-sm">Local rides</span>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-[#064B3B] mb-2">Hotel, Train Station and City Rides</h3>
+<p class="text-xs text-gray-600 leading-relaxed mb-4">
+                Short rides inside Makkah, Madinah and Jeddah: hotel to Haram area, train station, airport or anywhere you need to go.
+              </p>
+<ul class="text-xs text-gray-600 space-y-2 mb-6">
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Makkah and Madinah train stations</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Hotel and airport pickups</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Pre-booked, so your driver is ready</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="px-6 pb-6">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-[#064B3B] hover:text-[#F39A35] transition" href="#booking">
+<span>Book a city ride</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</article>
+<!-- Card 4: Ziyarat -->
+<article class="bg-[#FAFDFB] border border-gray-200/80 rounded-2xl overflow-hidden hover:shadow-lg transition-all flex flex-col justify-between">
+<div>
+<div class="relative h-44 w-full overflow-hidden">
+<img alt="Historic sites in Makkah and Madinah" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzcqR8mjnOc2J90xASqDHwOLNPdeBlvxgpy1pdQw3KKCgHnTHUSlLDR2_vCqFcSX-RWdOjO3xwD1QNBeF_-zMvKhRYIwPC79Lq6y2MIDvjxbH0TXF8_UhbT7lX0bqSEgEewaq-j6PA4xBWbLLLeABL_AC_iz8jW0n22yXBQrZW0OXjpKHHSn89ZiQPs2VmlGCjJJfK8amcXpIDcSAcjH2mvEQmbwTVBsjM1xKKINzN"/>
+<span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-[#064B3B] font-bold text-[10px] uppercase px-2.5 py-1 rounded-full shadow-sm">Ziyarat</span>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-[#064B3B] mb-2">Makkah and Madinah Ziyarat</h3>
+<p class="text-xs text-gray-600 leading-relaxed mb-4">
+                Visit the historic places of Makkah and Madinah at your own pace with a driver who waits for you.
+              </p>
+<ul class="text-xs text-gray-600 space-y-2 mb-6">
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Mazarat Makkah and Mazarat Madinah</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Makkah ziyarat with Umrah</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Time to pray and take photos</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="px-6 pb-6">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-[#064B3B] hover:text-[#F39A35] transition" href="#booking">
+<span>Plan your ziyarat</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</article>
+<!-- Card 5: Taif Day Trip -->
+<article class="bg-[#FAFDFB] border border-gray-200/80 rounded-2xl overflow-hidden hover:shadow-lg transition-all flex flex-col justify-between">
+<div>
+<div class="relative h-44 w-full overflow-hidden">
+<img alt="Taif road and mountains" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9c5QTt0C4r5UZHOerST94XUcxk7oFGMrTGUXC2qy7emeUz0ADuzN97HIfSCp6ICe-KMDkfy5FF0wt64UrSHbPBnlFeiyxNmZPXtWewd5ke-GcoIxE0_JAU-_N_iludkYMiqqWxhVLCXKDM9dQx8_xal4IYh4y514Oo-oDDnaCAtTaYupYAsILawHt1k40hONHUzpRB1PqHjbYfgI08VRXs8ERMObKOOv7a_h7bMzc"/>
+<span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-[#064B3B] font-bold text-[10px] uppercase px-2.5 py-1 rounded-full shadow-sm">Day trip</span>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-[#064B3B] mb-2">Taif Ziyarat and Back</h3>
+<p class="text-xs text-gray-600 leading-relaxed mb-4">
+                A comfortable return trip from your Makkah hotel to Taif and back, with stops planned around you.
+              </p>
+<ul class="text-xs text-gray-600 space-y-2 mb-6">
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Return trip from your Makkah hotel</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Private car, no sharing</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Flexible stops</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="px-6 pb-6">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-[#064B3B] hover:text-[#F39A35] transition" href="#booking">
+<span>Book a Taif trip</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</article>
+<!-- Card 6: Badr Route & Custom Trips -->
+<article class="bg-[#FAFDFB] border border-gray-200/80 rounded-2xl overflow-hidden hover:shadow-lg transition-all flex flex-col justify-between">
+<div>
+<div class="relative h-44 w-full overflow-hidden">
+<img alt="Badr historic landmarks" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTCYFrGkDUM7Sfm4kw2ogyQg0VyVdYJfA-xhboYmcmeugXWKNQqjtYMZ0zWej4O5RYO7sJP-pJF4aSJM1KS1pvtiP_oibTGtdQa4sk8sa5b85Ux7qY_2w0leOYzMgrFYstc3m70bwB75LOpMsupj90lDk7e_7FxYKfkDld259_8lQPqTG9o8oPOsZhZDHgfyKRqwEc6bYwZVkAMopbyJ7DmBCg4195SQFd6_PXEL09"/>
+<span class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-[#064B3B] font-bold text-[10px] uppercase px-2.5 py-1 rounded-full shadow-sm">Special requests</span>
+</div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-[#064B3B] mb-2">Badr Route and Custom Trips</h3>
+<p class="text-xs text-gray-600 leading-relaxed mb-4">
+                Going from Makkah to Madinah via Badr, or need a different route? Tell us what you have in mind and we will arrange it.
+              </p>
+<ul class="text-xs text-gray-600 space-y-2 mb-6">
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Makkah to Madinah via Badr</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Extra stops and waiting time</span>
+</li>
+<li class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>
+<span>Fare confirmed before the ride</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="px-6 pb-6">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-[#064B3B] hover:text-[#F39A35] transition" href="#booking">
+<span>Ask for a custom trip</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</article>
+</div>
+<!-- View All Services -->
+<div class="mt-12 text-center">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-[#F39A35] hover:text-[#064B3B] border border-[#F39A35]/50 px-6 py-2.5 rounded-full transition" href="#booking">
+<span>View all services</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</div>
+</section>
+<!-- END: RidesPlannedServicesSection -->
+<!-- BEGIN: HyundaiStariaFeaturedSection -->
+<section class="py-20 px-4 bg-[#FAFCF8]" data-purpose="featured-vehicle">
+<div class="max-w-6xl mx-auto">
+<!-- Section Header -->
+<div class="text-center mb-12">
+<p class="text-xs font-extrabold uppercase tracking-widest text-[#F39A35] mb-2">OUR FLEET</p>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-[#064B3B] mb-3">Travel In A Brand New Hyundai Staria</h2>
+<p class="text-sm text-gray-500 max-w-xl mx-auto">
+          Spacious, quiet and comfortable for families, groups and airport arrivals. Book it for your route today.
+        </p>
+</div>
+<!-- Feature Card Container -->
+<div class="bg-white rounded-3xl p-6 sm:p-10 shadow-md border border-gray-100 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Left: Vehicle Photo Gallery -->
+<div class="lg:col-span-6">
+<div class="relative bg-gray-50 rounded-2xl overflow-hidden p-4 border border-gray-100 flex items-center justify-center">
+<span class="absolute top-4 left-4 bg-emerald-950 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full z-10 shadow-sm">
+              AVAILABLE NOW
+            </span>
+<img alt="Brand new white Hyundai Staria private cab" class="w-full h-auto object-contain max-h-[300px] hover:scale-102 transition duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvXAnfW4GOI5XtzDbwxlQAEbOKooZqsBOfRUKu0vWZrQbkDZrwoh_y4yBwrePjPawq5HwSMRAV9xpu0UJd2sZysxhJZsIwYIZJE4GU-GzT63_LHdaazh2gSbuJbMg_S7TAkI7-MjrdWrqC2Z_6gd6fNXjK6oYMMWpKym_JZumAtG0Z4WqUEok3i0zG3T2wRfMHYYJUdun0tgv1ZnMRbTCmOOdWME5EA1CkBJk76Suw"/>
+</div>
+<!-- Thumbnails -->
+<div class="grid grid-cols-4 gap-2 mt-3">
+<div class="border-2 border-[#064B3B] rounded-lg overflow-hidden h-16 bg-gray-100 cursor-pointer">
+<img alt="Front view" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSbp7KF13-C6fAOdSHi1s_eGUQ0v3ySrFWYZJuSQfJGRhf_pxelLZHaPdmSA7r0tFdS_rfpzALVXyV399_8zA74Z47_ASAP3cJTAHOVdse6hdw_3FDMHv5ORNsuRK3OESmGcQkbPJeJq9ywe-DWJDGu5RKnqBdzlJHvgZMpuD63ddDZ_Rh10VeKeX0hEBVE0XX2gh_Nn9eUMnTWbP2z5A633qGraO0-EUnBI8SueTG"/>
+</div>
+<div class="border border-gray-200 rounded-lg overflow-hidden h-16 bg-gray-100 cursor-pointer opacity-70 hover:opacity-100 transition">
+<img alt="Cabin interior" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY10BgdRnHTLyZs42ECnElcvU3Qr0DnsGZdYsV-eEBedo2E5ro9uL13sX2-WJtGY9g1h9bpxZD8GBUkacXk1P7mkd8peNujhxOzKjTS8ei6vQCRmbeA325qUwQN5dBA0k_H5K-Qxjxj45vpmTNGJAWWtBzN6lF6RV2CS6xl9cvU_Gj9ye8k6eYSih3WeBi1apuDwpUUzTlWck2fD6YRMsqEzaKjIPTw5OMuhQaUZqJ"/>
+</div>
+<div class="border border-gray-200 rounded-lg overflow-hidden h-16 bg-gray-100 cursor-pointer opacity-70 hover:opacity-100 transition">
+<img alt="Luggage space" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDQYidmXnEKRxs8MR06hU3aBSGucQDvs9a7uvK9PcsLzAB16ZRLn8PQHcuruTzudXJDFS1DASXoTevw_Erc5orenHFlCVcEB6p03BqLwW7RJZ09lCYRJdgHma1qqRQ2I2xbuHZTzmaiHMCwz-hOtMAzFbH5QCp9DJp1eDPg0su2hAqI6usfCtbM1IIo_XfUvlCcwBl_5osdT6c9cyTCVpZfCfgYvsxuomQ7ku23FC1"/>
+</div>
+<div class="border border-gray-200 rounded-lg overflow-hidden h-16 bg-gray-100 cursor-pointer opacity-70 hover:opacity-100 transition">
+<img alt="Captain seats" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgfTBECxAdFp7KlybGFl4nhkVKh17HLHUYCk1tp82FAB4mvUxPL4apqbUXzDv_57Exvh1bXwj_Sll8WPToUO_zVWe7I1RfMLfxLvwhmNBTpoGZ0Cal8mSBNXG-Y0RYrEB4W4un8XeCMwTHyDkozUQaSHv_sJVWFsKSg725IkVwhyjWtGx75CNa-CJ0AJ-WoBAo8yODrJtRLTdZywA4to11EczvMxB3WVFSAHR0twr7"/>
+</div>
+</div>
+</div>
+<!-- Right: Specifications & CTA -->
+<div class="lg:col-span-6 lg:pl-4">
+<span class="text-[11px] font-extrabold uppercase tracking-widest text-[#F39A35] block mb-1">PREMIUM FAMILY &amp; GROUP CAR</span>
+<h3 class="text-2xl sm:text-3xl font-extrabold text-[#064B3B] mb-3">Hyundai Staria</h3>
+<p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-6">
+            Brand new Hyundai Staria: a spacious, quiet and comfortable car for families and groups. Book it for Jeddah Airport pickups, Makkah and Madinah transfers and ziyarat trips.
+          </p>
+<!-- Spec Stat Boxes -->
+<div class="grid grid-cols-3 gap-3 mb-6">
+<div class="bg-gray-50 rounded-xl p-3 border border-gray-100 text-left">
+<span class="text-[10px] text-gray-400 uppercase font-bold tracking-wider block">DOORS</span>
+<span class="text-lg font-extrabold text-[#064B3B]">4</span>
+</div>
+<div class="bg-gray-50 rounded-xl p-3 border border-gray-100 text-left">
+<span class="text-[10px] text-gray-400 uppercase font-bold tracking-wider block">SEATS</span>
+<span class="text-lg font-extrabold text-[#064B3B]">7</span>
+</div>
+<div class="bg-gray-50 rounded-xl p-3 border border-gray-100 text-left">
+<span class="text-[10px] text-gray-400 uppercase font-bold tracking-wider block">LUGGAGE</span>
+<span class="text-xs sm:text-sm font-extrabold text-[#064B3B] truncate block">Spacious boot</span>
+</div>
+</div>
+<!-- Bullet Features -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-8 text-xs text-gray-700 font-medium">
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600"></i>
+<span>Private ride with a professional driver</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600"></i>
+<span>Air-conditioned and comfortable</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600"></i>
+<span>Room for family and luggage</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600"></i>
+<span>Ideal for airport and ziyarat trips</span>
+</div>
+</div>
+<!-- Buttons -->
+<div class="flex flex-wrap items-center gap-3">
+<a class="bg-[#F39A35] hover:bg-[#df8724] text-white font-bold text-xs sm:text-sm py-3 px-6 rounded-full shadow hover:shadow-md transition flex items-center gap-2" href="#booking">
+<span>Book Now</span>
+<i class="fa-solid fa-arrow-right text-xs"></i>
+</a>
+<a class="border border-gray-300 hover:border-emerald-600 text-gray-700 hover:text-emerald-700 font-semibold text-xs sm:text-sm py-3 px-6 rounded-full transition flex items-center gap-2" href="https://wa.me/966591262425" target="_blank">
+<i class="fa-brands fa-whatsapp text-emerald-600 text-sm"></i>
+<span>Ask on WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: HyundaiStariaFeaturedSection -->
+<!-- BEGIN: CarForEveryGroupSizeSection -->
+<section class="py-20 bg-white border-t border-gray-100" data-purpose="car-fleet-grid">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Section Title -->
+<div class="text-center mb-14">
+<p class="text-xs font-extrabold uppercase tracking-widest text-[#F39A35] mb-2">MORE CARS</p>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-[#064B3B] mb-3">A Car For Every Group Size</h2>
+<p class="text-sm text-gray-500 max-w-xl mx-auto">
+          From comfortable sedans to an SUV, a Staria and a Hiace for bigger groups. Pick the vehicle that fits your trip and book it online.
+        </p>
+</div>
+<!-- 4 Vehicles Horizontal Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Car 1: Toyota Camry -->
+<div class="bg-[#FAFDFB] border border-gray-200/90 rounded-2xl p-4 flex flex-col justify-between hover:shadow-lg transition">
+<div>
+<div class="h-40 rounded-xl bg-gray-50 overflow-hidden mb-4 border border-gray-100 flex items-center justify-center">
+<img alt="Toyota Camry Sedan" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_VmOkkscqbBB2TqrWa54evIb_u6ijcFKqJRoJWXnOljqTTzCInali6zv17bZCuZ0j4F0bbfIxiv_jsVu4MbqxoDC7vVGls7qMmnPboEGKLhSefUaHsSFy036QvxvDb6LEHVsgKss2BMMFPq0p-5VnF8wjNg2i2PJsNvuDJ-Y73k8iKfUpW4Yn8lJLe9j-gmJM4nW7WR8AeIJ4UPHiqcYl1SuMF0HjA2y4UspCwMiX"/>
+</div>
+<h3 class="font-bold text-base text-[#064B3B] mb-1">Toyota Camry</h3>
+<p class="text-[11px] text-gray-500 font-medium mb-4">Doors 4  •  Seats 4  •  Luggage: Standard boot</p>
+</div>
+<a class="w-full text-center bg-[#F39A35] hover:bg-[#df8724] text-white font-bold text-xs py-2.5 px-4 rounded-xl shadow-sm transition flex items-center justify-center gap-1.5" href="#booking">
+<span>Book Now</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+<!-- Car 2: Hyundai Sonata -->
+<div class="bg-[#FAFDFB] border border-gray-200/90 rounded-2xl p-4 flex flex-col justify-between hover:shadow-lg transition">
+<div>
+<div class="h-40 rounded-xl bg-gray-50 overflow-hidden mb-4 border border-gray-100 flex items-center justify-center">
+<img alt="Hyundai Sonata Sedan" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4RSUAvf5vTwl33tKWlUZSYWkjPjecvyYKNwy5mNsukfqA6kqZuo0sSPZMh6Gd9I_S_tHsbfsDlW-iMq8dmSD0SHIV4BiF7ZA65VQAXsW3EuoZiBC4c_aA4iYTET9L87thr1eNFbC2c1-KwjsNEIoQude6rbAKDoGZkk-22X7EA_l-Yr9-0hdQ5YpN_-HLjSzS1sL51U8XLdSKhhW7zrR50MQb5-H_tqvsGxRRVrgC"/>
+</div>
+<h3 class="font-bold text-base text-[#064B3B] mb-1">Hyundai Sonata</h3>
+<p class="text-[11px] text-gray-500 font-medium mb-4">Doors 4  •  Seats 4  •  Luggage: Standard boot</p>
+</div>
+<a class="w-full text-center bg-[#F39A35] hover:bg-[#df8724] text-white font-bold text-xs py-2.5 px-4 rounded-xl shadow-sm transition flex items-center justify-center gap-1.5" href="#booking">
+<span>Book Now</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+<!-- Car 3: GMC Yukon -->
+<div class="bg-[#FAFDFB] border border-gray-200/90 rounded-2xl p-4 flex flex-col justify-between hover:shadow-lg transition">
+<div>
+<div class="h-40 rounded-xl bg-gray-50 overflow-hidden mb-4 border border-gray-100 flex items-center justify-center">
+<img alt="GMC Yukon SUV" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA64u8skv650UHGFXheDuGJdu3OHb6pVP3k85ZmtMD0OwEhJY8T9JJ6niGiNDdtBdIDRdeibFvXyqa4KLtoUfsCBl0uo2tjsFSZtpit457jBqIELqwVBKvgb8vw5OA7ZjgeIjqCQQSF5beCuA_VuWkjJtRxJFwaA1E0kR0hGnpdVZdnkzJg0kvXUkYE3kXEjp-qboeyh4uMPMhVEXafGTsq6TjbHNkqzMAqY5fDtDwG"/>
+</div>
+<h3 class="font-bold text-base text-[#064B3B] mb-1">GMC Yukon</h3>
+<p class="text-[11px] text-gray-500 font-medium mb-4">Doors 4  •  Seats 7  •  Luggage: Large boot</p>
+</div>
+<a class="w-full text-center bg-[#F39A35] hover:bg-[#df8724] text-white font-bold text-xs py-2.5 px-4 rounded-xl shadow-sm transition flex items-center justify-center gap-1.5" href="#booking">
+<span>Book Now</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+<!-- Car 4: Toyota Hiace -->
+<div class="bg-[#FAFDFB] border border-gray-200/90 rounded-2xl p-4 flex flex-col justify-between hover:shadow-lg transition">
+<div>
+<div class="h-40 rounded-xl bg-gray-50 overflow-hidden mb-4 border border-gray-100 flex items-center justify-center">
+<img alt="Toyota Hiace Van" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3oKGt4NthYprA5KdRRICZ1_iOFb5nMrPd7eZS0cfQkp7Rznd0C6X-ZC7HGsrzl8ODIaf3SD0RCYmL37i_UVI21_yq2gWS52NUqsQ_wPIuF7nSlAquj3PTBI0W7ggMc_-nF7xCvwWWnPQ-mTjVUZN_BM6LZwnRneVBQB0bReiD_Sck3Q-uB8YvHe9lywyIF3plUZkDXdaXXGtD41ecZPfeqegHlup6nPs7ZR8zGCuK"/>
+</div>
+<h3 class="font-bold text-base text-[#064B3B] mb-1">Toyota Hiace</h3>
+<p class="text-[11px] text-gray-500 font-medium mb-4">Doors 4  •  Seats 11  •  Luggage: Large luggage area</p>
+</div>
+<a class="w-full text-center bg-[#F39A35] hover:bg-[#df8724] text-white font-bold text-xs py-2.5 px-4 rounded-xl shadow-sm transition flex items-center justify-center gap-1.5" href="#booking">
+<span>Book Now</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</div>
+<!-- Center Button -->
+<div class="mt-10 text-center">
+<a class="inline-flex items-center gap-2 text-xs font-bold text-[#F39A35] hover:text-[#064B3B] border border-[#F39A35]/50 px-6 py-2.5 rounded-full transition" href="#booking">
+<span>View all cars</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+</div>
+</section>
+<!-- END: CarForEveryGroupSizeSection -->
+<!-- BEGIN: CalmerWayTravelFeatureSection -->
+<section class="py-20 px-4 bg-[#FAFCF8]" data-purpose="why-choose-us">
+<div class="max-w-6xl mx-auto bg-[#EBF5F0] rounded-3xl p-6 sm:p-12 border border-emerald-100/80 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Left Photo: Masjid Al Haram View -->
+<div class="lg:col-span-5">
+<div class="rounded-2xl overflow-hidden shadow-md h-80 sm:h-96 relative border border-white">
+<img alt="Pilgrims at Masjid Al Haram Kaaba daylight scenic view" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7uzu5dR7trCtGSPs2lQ7avPbsbd_vmd81l7U_xVRKN2TH3xeQGeFfwUynUhkP83hrY0XZlzIxMJb0TNuQnPgzJ98SRZK-cn2QLiefT2Y8ZqmgUixoOWdPZOiuWV-hxU0fXWzbLVZJBUwLzL4a3ZwFLByewj3MOeroskDH4SjsM0SXw__jnhJb45s2yBPc36EOLVYWVlJrb7jx2IKpCXIkOKEJmfrvN4cDvmsOga34"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white text-xs">
+<span class="font-bold">Peace of mind for your holy journey</span>
+</div>
+</div>
+</div>
+<!-- Right Copy & Key Pillars -->
+<div class="lg:col-span-7">
+<span class="text-[11px] font-extrabold uppercase tracking-widest text-[#F39A35] block mb-1">WHY SARMAD CABS</span>
+<h2 class="text-2xl sm:text-3xl font-extrabold text-[#064B3B] mb-3">
+          A calmer way to travel between the holy cities
+        </h2>
+<p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-8">
+          Your trip is already full of plans. Getting from the airport to your hotel, or from Makkah to Madinah, should be the easy part. Here is how we keep it that way.
+        </p>
+<!-- 4 Sub-feature Boxes -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-emerald-100/90 text-[#064B3B] flex items-center justify-center shrink-0">
+<i class="fa-regular fa-calendar-check text-sm"></i>
+</div>
+<div>
+<h4 class="font-bold text-xs sm:text-sm text-[#064B3B] mb-1">Pre-booked and confirmed</h4>
+<p class="text-[11px] text-gray-600 leading-normal">
+                Route, time and pickup point are confirmed with you before the ride.
+              </p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-emerald-100/90 text-[#064B3B] flex items-center justify-center shrink-0">
+<i class="fa-solid fa-car text-sm"></i>
+</div>
+<div>
+<h4 class="font-bold text-xs sm:text-sm text-[#064B3B] mb-1">A comfortable, modern car</h4>
+<p class="text-[11px] text-gray-600 leading-normal">
+                A modern car with room for your family and your luggage.
+              </p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-emerald-100/90 text-[#064B3B] flex items-center justify-center shrink-0">
+<i class="fa-regular fa-comment-dots text-sm"></i>
+</div>
+<div>
+<h4 class="font-bold text-xs sm:text-sm text-[#064B3B] mb-1">Easy communication</h4>
+<p class="text-[11px] text-gray-600 leading-normal">
+                Message us on WhatsApp for quick answers and booking changes.
+              </p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-emerald-100/90 text-[#064B3B] flex items-center justify-center shrink-0">
+<i class="fa-solid fa-handshake text-sm"></i>
+</div>
+<div>
+<h4 class="font-bold text-xs sm:text-sm text-[#064B3B] mb-1">Fare agreed first</h4>
+<p class="text-[11px] text-gray-600 leading-normal">
+                You know the fare before you travel and pay the driver on pickup.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: CalmerWayTravelFeatureSection -->
+<!-- BEGIN: FourSimpleStepsSection -->
+<section class="py-20 bg-white" data-purpose="how-it-works">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Header -->
+<div class="text-center mb-14">
+<p class="text-xs font-extrabold uppercase tracking-widest text-[#F39A35] mb-2">HOW IT WORKS</p>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-[#064B3B] mb-3">Four simple steps to your ride</h2>
+<p class="text-sm text-gray-500 max-w-xl mx-auto">
+          From choosing your route to stepping into the car, here is how booking works.
+        </p>
+</div>
+<!-- 4 Step Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Step 01 -->
+<div class="border border-gray-200/90 rounded-2xl p-6 bg-[#FAFDFB] relative flex flex-col justify-between hover:border-[#064B3B] transition">
+<div>
+<span class="text-4xl font-extrabold text-orange-400/80 block mb-3 font-serif">01</span>
+<h3 class="text-base font-bold text-[#064B3B] mb-2">Choose your route</h3>
+<p class="text-xs text-gray-600 leading-relaxed">
+              Choose your car and select your route, for example Jeddah Airport to Makkah Hotel.
+            </p>
+</div>
+</div>
+<!-- Step 02 -->
+<div class="border border-gray-200/90 rounded-2xl p-6 bg-[#FAFDFB] relative flex flex-col justify-between hover:border-[#064B3B] transition">
+<div>
+<span class="text-4xl font-extrabold text-orange-400/80 block mb-3 font-serif">02</span>
+<h3 class="text-base font-bold text-[#064B3B] mb-2">Add your trip details</h3>
+<p class="text-xs text-gray-600 leading-relaxed">
+              Tell us the pickup date, time and place, the number of passengers and your luggage.
+            </p>
+</div>
+</div>
+<!-- Step 03 -->
+<div class="border border-gray-200/90 rounded-2xl p-6 bg-[#FAFDFB] relative flex flex-col justify-between hover:border-[#064B3B] transition">
+<div>
+<span class="text-4xl font-extrabold text-orange-400/80 block mb-3 font-serif">03</span>
+<h3 class="text-base font-bold text-[#064B3B] mb-2">Confirm your booking</h3>
+<p class="text-xs text-gray-600 leading-relaxed">
+              Add it to your cart and confirm. We check the details and confirm your fare on WhatsApp.
+            </p>
+</div>
+</div>
+<!-- Step 04 -->
+<div class="border border-gray-200/90 rounded-2xl p-6 bg-[#FAFDFB] relative flex flex-col justify-between hover:border-[#064B3B] transition">
+<div>
+<span class="text-4xl font-extrabold text-orange-400/80 block mb-3 font-serif">04</span>
+<h3 class="text-base font-bold text-[#064B3B] mb-2">Enjoy your ride</h3>
+<p class="text-xs text-gray-600 leading-relaxed">
+              Your driver is ready at the agreed time. Pay on pickup and travel in comfort.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: FourSimpleStepsSection -->
+<!-- BEGIN: AboutSarmadCabsPilgrimsSection -->
+<section class="py-20 px-4 bg-[#FAFCF8] border-t border-gray-100" data-purpose="about-section" id="about">
+<div class="max-w-6xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-12">
+<!-- Left Editorial Copy -->
+<div class="lg:col-span-7">
+<span class="text-[11px] font-extrabold uppercase tracking-widest text-[#F39A35] block mb-1">ABOUT SARMAD CABS</span>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-[#064B3B] mb-4">
+            Taxi service built around pilgrims and visitors
+          </h2>
+<p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
+            Sarmad Cabs provides taxi and transfer service for Jeddah Airport, Makkah, Madinah and Taif, as well as ziyarat trips to Makkah, Madinah, Taif and Badr.
+          </p>
+<p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-6">
+            We keep things simple: you choose a route, tell us your trip details and we confirm everything with you. Your driver and your car are ready when you are.
+          </p>
+<!-- Checklists -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-gray-700 font-medium mb-6">
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600"></i>
+<span>Jeddah Airport pickups</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600"></i>
+<span>Makkah and Madinah transfers</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600"></i>
+<span>Taif and Badr ziyarat</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-circle-check text-emerald-600"></i>
+<span>Hotel and train station rides</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 text-xs font-bold text-[#064B3B] hover:text-[#F39A35] transition" href="#booking">
+<span>More about us</span>
+<i class="fa-solid fa-arrow-right text-[10px]"></i>
+</a>
+</div>
+<!-- Right Daylight Prophet's Mosque Photo -->
+<div class="lg:col-span-5">
+<div class="rounded-2xl overflow-hidden shadow-lg h-72 sm:h-80 border-4 border-white">
+<img alt="Prophet's Mosque Al-Masjid an-Nabawi white umbrellas and minarets in clear daylight" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfhoJsdgk5qckWeB5toHpjH0BEaqdhmvbvCjNn2XD-i0Qtyvt7pXDdsWK9q2vCQv6WOenyJ_VlpjqijY3z2J3xLzZJElW0zn_hE6dVHQubb7ZT8cvHtSTcG4sseYgGI37aJonOKqG-I6mS9gSPVIjTQ-ks4GDcc5M5AqJZiSoLo88G_ddXUuVLBU-yc9UALBTUx5JEWS2iVPjq3YF-s0P27SyUoaQKwsS_aFq3h1sr"/>
+</div>
+</div>
+</div>
+<!-- Vision & Mission Dual Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+<!-- Vision -->
+<div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
+<span class="text-[10px] font-extrabold uppercase tracking-widest text-[#F39A35] block mb-1">OUR VISION</span>
+<p class="text-xs text-gray-600 leading-relaxed">
+            To become a trusted name for taxi and transfer service between Jeddah, Makkah and Madinah, known for comfort, honesty and care for every passenger.
+          </p>
+</div>
+<!-- Mission -->
+<div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
+<span class="text-[10px] font-extrabold uppercase tracking-widest text-[#F39A35] block mb-1">OUR MISSION</span>
+<p class="text-xs text-gray-600 leading-relaxed">
+            To make every ride smooth: clear booking, a clean and comfortable car, a professional driver and friendly support from the first message to the last kilometre.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: AboutSarmadCabsPilgrimsSection -->
+<!-- BEGIN: PassengerReviewsSection -->
+<section class="py-20 px-4 bg-white" data-purpose="passenger-reviews">
+<div class="max-w-6xl mx-auto">
+<!-- Reviews Header with pagination arrows -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+<div>
+<p class="text-xs font-extrabold uppercase tracking-widest text-[#F39A35] mb-2">REVIEWS</p>
+<h2 class="text-2xl sm:text-4xl font-extrabold text-[#064B3B]">What Our Passengers Say</h2>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-xs font-bold text-gray-400">04 / 06</span>
+<button aria-label="Previous Review" class="w-8 h-8 rounded-full border border-gray-200 hover:border-[#064B3B] flex items-center justify-center text-gray-600 hover:text-[#064B3B] transition">
+<i class="fa-solid fa-chevron-left text-xs"></i>
+</button>
+<button aria-label="Next Review" class="w-8 h-8 rounded-full border border-gray-200 hover:border-[#064B3B] flex items-center justify-center text-gray-600 hover:text-[#064B3B] transition">
+<i class="fa-solid fa-chevron-right text-xs"></i>
+</button>
+</div>
+</div>
+<!-- Testimonial Banner Card (#FAF8EF Cream Background) -->
+<div class="bg-[#FAF8EF] rounded-3xl p-6 sm:p-10 border border-amber-100/60 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Left: Photo of pilgrims at holy site -->
+<div class="lg:col-span-5">
+<div class="rounded-2xl overflow-hidden shadow-sm h-72 sm:h-80 relative border border-white">
+<img alt="Pilgrims in traditional ihram and thobe praying peacefully" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGPkuF4XXDPCEldW-9vOKDmQUSrrchxpAsN13HtlLMH6dZMlgWvk7yQWDPx48x7z_ZwsPYkQw9exYE_ZEp85xdXpt9uBi3RvwqulXQsqLFoeNwCzOgtpeADdcA_qzKk-ts1-6jZAhhyCLvv4lqZL0QwbThYnV8tWCgVqtjEu_2KrSKxSCEg-JeESX1KYOamR5vhIu-2BzP1-szeGPSy0z40ICps2OH2543ldrCMlT9"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 bg-black/40 backdrop-blur-md px-3 py-1 rounded-full text-white text-[11px] flex items-center gap-1.5">
+<i class="fa-solid fa-location-dot text-[#F39A35]"></i>
+<span>Ziyarat • Makkah ziyarat with 5 Umrah</span>
+</div>
+</div>
+</div>
+<!-- Right: Testimonial Quotes -->
+<div class="lg:col-span-7 relative">
+<!-- Big decorative quote icon -->
+<div class="text-[#F39A35]/30 text-6xl absolute -top-8 right-0 font-serif">“</div>
+<!-- Stars -->
+<div class="flex items-center gap-1 text-[#F39A35] text-sm mb-4">
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>
+</div>
+<!-- Quote -->
+<blockquote class="text-base sm:text-xl font-bold text-[#064B3B] leading-relaxed mb-6">
+            "Our driver waited patiently at every stop and knew the places well. We could pray and take our time, and the whole trip felt unhurried and respectful."
+          </blockquote>
+<!-- Author -->
+<div>
+<h4 class="font-bold text-sm text-[#064B3B]">Noura Al-Otaibi</h4>
+<p class="text-xs text-gray-500 font-medium">Ziyarat • Makkah ziyarat with 5 Umrah</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: PassengerReviewsSection -->
+<!-- BEGIN: FAQSection -->
+<section class="py-20 px-4 bg-[#FAFCF8] border-t border-gray-100" data-purpose="frequently-asked-questions">
+<div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- FAQ Left Sidebar -->
+<div class="lg:col-span-4">
+<p class="text-xs font-extrabold uppercase tracking-widest text-[#F39A35] mb-2">FAQS</p>
+<h2 class="text-2xl sm:text-3xl font-extrabold text-[#064B3B] mb-3">
+          Questions Our Passengers Ask
+        </h2>
+<p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-6">
+          Can't find your answer? Message us on WhatsApp and we will reply.
+        </p>
+<a class="inline-flex items-center gap-2 border border-gray-300 hover:border-[#064B3B] text-gray-700 hover:text-[#064B3B] text-xs font-bold py-2.5 px-5 rounded-full transition" href="https://wa.me/966591262425" target="_blank">
+<i class="fa-brands fa-whatsapp text-emerald-600 text-sm"></i>
+<span>Ask on WhatsApp</span>
+</a>
+</div>
+<!-- FAQ Accordion List -->
+<div class="lg:col-span-8 space-y-3">
+<!-- Accordion Item 1 (Active) -->
+<div class="border border-gray-200 rounded-2xl bg-white p-5 shadow-sm">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="font-bold text-xs sm:text-sm text-[#064B3B]">How do I book a ride?</h3>
+<span class="w-6 h-6 rounded-full bg-orange-100 text-[#F39A35] flex items-center justify-center text-xs font-bold shrink-0">
+<i class="fa-solid fa-chevron-up"></i>
+</span>
+</div>
+<div class="mt-3 text-xs text-gray-600 leading-relaxed pt-2 border-t border-gray-50">
+            Open the Book A Ride page, choose your car, select your route and fill in your trip details. Add the booking to your cart and confirm it at checkout. We then confirm your ride with you on WhatsApp. You can also message us directly on WhatsApp at +966 591 26 24 25.
+          </div>
+</div>
+<!-- Accordion Item 2 -->
+<div class="border border-gray-200 rounded-2xl bg-white p-4 hover:border-gray-300 transition">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="font-semibold text-xs sm:text-sm text-gray-800">Do I pay online?</h3>
+<span class="text-gray-400 text-xs"><i class="fa-solid fa-chevron-down"></i></span>
+</div>
+</div>
+<!-- Accordion Item 3 -->
+<div class="border border-gray-200 rounded-2xl bg-white p-4 hover:border-gray-300 transition">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="font-semibold text-xs sm:text-sm text-gray-800">Will someone meet me at Jeddah Airport?</h3>
+<span class="text-gray-400 text-xs"><i class="fa-solid fa-chevron-down"></i></span>
+</div>
+</div>
+<!-- Accordion Item 4 -->
+<div class="border border-gray-200 rounded-2xl bg-white p-4 hover:border-gray-300 transition">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="font-semibold text-xs sm:text-sm text-gray-800">Which places do you cover?</h3>
+<span class="text-gray-400 text-xs"><i class="fa-solid fa-chevron-down"></i></span>
+</div>
+</div>
+<!-- Accordion Item 5 -->
+<div class="border border-gray-200 rounded-2xl bg-white p-4 hover:border-gray-300 transition">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="font-semibold text-xs sm:text-sm text-gray-800">How many people and bags fit in your cars?</h3>
+<span class="text-gray-400 text-xs"><i class="fa-solid fa-chevron-down"></i></span>
+</div>
+</div>
+<!-- Accordion Item 6 -->
+<div class="border border-gray-200 rounded-2xl bg-white p-4 hover:border-gray-300 transition">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="font-semibold text-xs sm:text-sm text-gray-800">Can I change or cancel my booking?</h3>
+<span class="text-gray-400 text-xs"><i class="fa-solid fa-chevron-down"></i></span>
+</div>
+</div>
+<!-- Accordion Item 7 -->
+<div class="border border-gray-200 rounded-2xl bg-white p-4 hover:border-gray-300 transition">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="font-semibold text-xs sm:text-sm text-gray-800">Do you offer child seats or extra stops?</h3>
+<span class="text-gray-400 text-xs"><i class="fa-solid fa-chevron-down"></i></span>
+</div>
+</div>
+<!-- Accordion Item 8 -->
+<div class="border border-gray-200 rounded-2xl bg-white p-4 hover:border-gray-300 transition">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="font-semibold text-xs sm:text-sm text-gray-800">What if my flight is delayed?</h3>
+<span class="text-gray-400 text-xs"><i class="fa-solid fa-chevron-down"></i></span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: FAQSection -->
+<!-- BEGIN: ReadyToBookCallToAction -->
+<section class="py-12 px-4 bg-[#FAFCF8]" data-purpose="cta-banner">
+<div class="max-w-6xl mx-auto bg-[#064B3B] rounded-3xl p-8 sm:p-12 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+<div>
+<h2 class="text-2xl sm:text-3xl font-extrabold mb-2">Ready to book your ride?</h2>
+<p class="text-xs sm:text-sm text-gray-300 max-w-lg leading-relaxed">
+          Choose your route, send your trip details and we will confirm your booking on WhatsApp.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-3 shrink-0">
+<a class="bg-[#F39A35] hover:bg-[#df8724] text-white font-bold text-xs sm:text-sm py-3 px-6 rounded-full shadow transition flex items-center gap-2" href="#booking">
+<span>Book a car</span>
+<i class="fa-solid fa-arrow-right text-xs"></i>
+</a>
+<a class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm py-3 px-6 rounded-full shadow transition flex items-center gap-2" href="https://wa.me/966591262425" target="_blank">
+<i class="fa-brands fa-whatsapp text-sm"></i>
+<span>WhatsApp us</span>
+</a>
+</div>
+</div>
+</section>
+<!-- END: ReadyToBookCallToAction -->
+<!-- BEGIN: MainFooter -->
+<footer class="bg-[#032F27] text-gray-300 pt-16 pb-8 border-t border-emerald-950" data-purpose="site-footer" id="contact">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<!-- Footer Columns -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+<!-- Column 1: Brand Info -->
+<div class="lg:col-span-2">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-[#F39A35]">
+<i class="fa-solid fa-car-side text-lg"></i>
+</div>
+<div class="flex flex-col">
+<span class="text-xl font-extrabold tracking-tight text-white leading-none uppercase">Sarmad<span class="text-[#F39A35]">Cabs</span></span>
+<span class="text-[10px] text-gray-400 font-semibold tracking-wider uppercase">Holy Cities &amp; Airport Rides</span>
+</div>
+</div>
+<p class="text-xs text-gray-400 leading-relaxed mb-6 max-w-sm">
+            Private taxi and transfer service for Jeddah Airport, Makkah, Madinah, Taif and the Badr ziyarat route. Clean, comfortable modern cars, booked in advance.
+          </p>
+<a class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold py-2.5 px-5 rounded-full transition shadow" href="https://wa.me/966591262425" target="_blank">
+<i class="fa-brands fa-whatsapp"></i>
+<span>Book on WhatsApp</span>
+</a>
+</div>
+<!-- Column 2: Company -->
+<div>
+<h4 class="text-white text-xs font-bold uppercase tracking-wider mb-4">COMPANY</h4>
+<ul class="space-y-2.5 text-xs text-gray-400">
+<li><a class="hover:text-white transition" href="#home">Home</a></li>
+<li><a class="hover:text-white transition" href="#about">About Us</a></li>
+<li><a class="hover:text-white transition" href="#services">Services</a></li>
+<li><a class="hover:text-white transition" href="#booking">Book A Ride</a></li>
+<li><a class="hover:text-white transition" href="#services">Ziyarat Tours</a></li>
+<li><a class="hover:text-white transition" href="#contact">Contact</a></li>
+</ul>
+</div>
+<!-- Column 3: Services -->
+<div>
+<h4 class="text-white text-xs font-bold uppercase tracking-wider mb-4">SERVICES</h4>
+<ul class="space-y-2.5 text-xs text-gray-400">
+<li><a class="hover:text-white transition" href="#services">Jeddah Airport Transfers</a></li>
+<li><a class="hover:text-white transition" href="#services">Makkah and Madinah Transfers</a></li>
+<li><a class="hover:text-white transition" href="#services">Hotel and Train Station Rides</a></li>
+<li><a class="hover:text-white transition" href="#services">Taif Ziyarat</a></li>
+<li><a class="hover:text-white transition" href="#services">Badr Ziyarat Route</a></li>
+</ul>
+</div>
+<!-- Column 4: Get In Touch -->
+<div>
+<h4 class="text-white text-xs font-bold uppercase tracking-wider mb-4">GET IN TOUCH</h4>
+<div class="space-y-3 text-xs text-gray-400">
+<div>
+<span class="block text-[10px] text-gray-500 uppercase font-semibold">CALL OR WHATSAPP</span>
+<a class="text-white hover:text-[#F39A35] font-semibold transition" href="tel:+966591262425">+966 591 26 24 25</a>
+</div>
+<div>
+<span class="block text-[10px] text-gray-500 uppercase font-semibold">EMAIL</span>
+<a class="hover:text-white transition" href="mailto:sarmadcabs@gmail.com">sarmadcabs@gmail.com</a>
+</div>
+<div>
+<span class="block text-[10px] text-gray-500 uppercase font-semibold">ADDRESS</span>
+<p class="text-gray-300">MBNV4101, 6769, Az Zahir, Makkah 24232, Saudi Arabia</p>
+<a class="text-emerald-400 text-[11px] underline hover:text-emerald-300" href="#">View on Google Maps</a>
+</div>
+<!-- Social Icons -->
+<div class="pt-2">
+<span class="block text-[10px] text-gray-500 uppercase font-semibold mb-2">FOLLOW US</span>
+<div class="flex items-center space-x-3">
+<a aria-label="Facebook" class="w-8 h-8 rounded-full bg-white/5 hover:bg-white/10 flex items-center justify-center text-gray-300 hover:text-white transition" href="#">
+<i class="fa-brands fa-facebook-f text-xs"></i>
+</a>
+<a aria-label="TikTok" class="w-8 h-8 rounded-full bg-white/5 hover:bg-white/10 flex items-center justify-center text-gray-300 hover:text-white transition" href="#">
+<i class="fa-brands fa-tiktok text-xs"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Copyright & Bottom Links -->
+<div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+<div>
+          © 2024 Sarmad Cabs. All rights reserved.
+        </div>
+<div class="flex items-center space-x-6 text-[11px]">
+<a class="hover:text-gray-400 transition" href="#">Terms &amp; Conditions</a>
+<a class="hover:text-gray-400 transition" href="#">Privacy Policy</a>
+<a class="hover:text-gray-400 transition" href="#">Refund &amp; Cancellation Policy</a>
+<a class="hover:text-gray-400 transition" href="#">Photo credits</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- END: MainFooter -->
+<!-- BEGIN: FloatingWhatsAppWidget -->
+<aside aria-label="Quick WhatsApp Contact" class="fixed bottom-6 right-6 z-50">
+<a aria-label="Chat with Sarmad Cabs on WhatsApp" class="w-14 h-14 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300" href="https://wa.me/966591262425" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-whatsapp text-3xl"></i>
+</a>
+</aside>
+<!-- END: FloatingWhatsAppWidget -->
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Sarmad Cabs — Saudi Arabia Airport Transfers & Ziyarat",
+  "description": "Private airport transfers, Makkah and Madinah intercity rides, and guided Ziyarat tours across Saudi Arabia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
